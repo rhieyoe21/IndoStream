@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Anichin.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Anichin.cs3",
     "status": 1,
     "version": 6,
     "name": "Anichin",
@@ -10,7 +10,7 @@
     ],
     "description": "Nonton streaming anime terlengkap dan terupdate dari Anichin.",
     "fileSize": 30181,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "Anime",
@@ -22,7 +22,7 @@
     "fileHash": "sha256-491ef64ecb53af4371082cd6145d5face22279fc4d95d008a2a2b1138531091c"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Animasu.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Animasu.cs3",
     "status": 1,
     "version": 18,
     "name": "Animasu",
@@ -32,7 +32,7 @@
     ],
     "description": "Nonton streaming anime subtitle Indonesia terlengkap dan terupdate dari Animasu.",
     "fileSize": 36768,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AnimeMovie",
@@ -44,7 +44,7 @@
     "fileHash": "sha256-be19c329668b91e08afe543298794f6e80e2f293092abf3bb219a644ce476d41"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/AnimeIndo.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/AnimeIndo.cs3",
     "status": 1,
     "version": 32,
     "name": "AnimeIndo",
@@ -54,7 +54,7 @@
     ],
     "description": "Nonton streaming anime subtitle Indonesia terlengkap dan terupdate dari AnimeIndo.",
     "fileSize": 27644,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AnimeMovie",
@@ -66,7 +66,7 @@
     "fileHash": "sha256-c2f88928ca3c5a9a6acdb5cf1a46a89a38222665098a247eb4b59df682da9b77"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/AnimeSail.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/AnimeSail.cs3",
     "status": 1,
     "version": 21,
     "name": "AnimeSail",
@@ -76,7 +76,7 @@
     ],
     "description": "Nonton streaming anime subtitle Indonesia terlengkap dari AnimeSail.",
     "fileSize": 28861,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AnimeMovie",
@@ -88,7 +88,7 @@
     "fileHash": "sha256-69df3073a02c8a1119a50c5ae3b46b628f4af81109184fdca6daeee8f41ed7bc"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Anoboy.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Anoboy.cs3",
     "status": 1,
     "version": 7,
     "name": "Anoboy",
@@ -98,7 +98,7 @@
     ],
     "description": "Nonton anime subtitle Indonesia terlengkap dan terupdate dari Anoboy.",
     "fileSize": 33402,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AnimeMovie",
@@ -110,7 +110,7 @@
     "fileHash": "sha256-a7f5ff6f23ab868ee68d634f74c31db591e5935aee929d698685cf1d62f60d36"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Budi.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Budi.cs3",
     "status": 1,
     "version": 3,
     "name": "Budi",
@@ -120,7 +120,7 @@
     ],
     "description": "Koleksi buku video edukasi anak dan literasi digital dari BUDI Kemendikdasmen.",
     "fileSize": 16973,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "Movie"
@@ -130,7 +130,7 @@
     "fileHash": "sha256-8a868e01f6fc89e97793be79cedff369850ec4f9efdc24366ba7901415419137"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/DramaQu.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/DramaQu.cs3",
     "status": 1,
     "version": 4,
     "name": "DramaQu",
@@ -140,7 +140,7 @@
     ],
     "description": "Nonton streaming drama Korea, drama Asia, dan film subtitle Indonesia terupdate dari DramaQu.",
     "fileSize": 30979,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AsianDrama",
@@ -151,7 +151,7 @@
     "fileHash": "sha256-ad41adafa66ef018bcf5c09c7e54f3823f30551e05eb780fc545cd739aa9ebf5"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Dubbindo.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Dubbindo.cs3",
     "status": 1,
     "version": 5,
     "name": "Dubbindo",
@@ -161,7 +161,7 @@
     ],
     "description": "Nonton kartun, anime, dan serial dubbing Indonesia dari Dubbindo.",
     "fileSize": 17270,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "TvSeries",
@@ -174,7 +174,7 @@
     "fileHash": "sha256-92257686d21d180f6160562968da4a59a8ff025ce99c03f4c09f14603375d0f9"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Dutamovie.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Dutamovie.cs3",
     "status": 1,
     "version": 10,
     "name": "Dutamovie",
@@ -184,7 +184,7 @@
     ],
     "description": "Nonton streaming film bioskop sub Indo terlengkap dari DutaMovie.",
     "fileSize": 37189,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AsianDrama",
@@ -196,7 +196,7 @@
     "fileHash": "sha256-86785acfed6bb37ab537d9888eae5045368b7658b16983b6fd5a9639f6931742"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Gomunime.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Gomunime.cs3",
     "status": 1,
     "version": 10,
     "name": "Gomunime",
@@ -206,7 +206,7 @@
     ],
     "description": "Nonton streaming anime subtitle Indonesia terlengkap dari Gomunime.",
     "fileSize": 25542,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AnimeMovie",
@@ -218,7 +218,7 @@
     "fileHash": "sha256-bbbd86dd8e85fe62902c773ad182695da9836b935f4ba850d15f93cbf9596da4"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Idlix.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Idlix.cs3",
     "status": 1,
     "version": 35,
     "name": "Idlix",
@@ -228,7 +228,7 @@
     ],
     "description": "Nonton streaming film dan serial TV subtitle Indonesia terlengkap dari Idlix.",
     "fileSize": 79640,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "TvSeries",
@@ -241,7 +241,7 @@
     "fileHash": "sha256-7d63ae7c606be1ad32427a42374ed5d0cb03d36c7233f29c4a4191d46aa592bc"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/IndoTV.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/IndoTV.cs3",
     "status": 1,
     "version": 10,
     "name": "IndoTV",
@@ -251,7 +251,7 @@
     ],
     "description": "Siaran langsung saluran televisi nasional dan internasional Indonesia dari IndoTV.",
     "fileSize": 21145,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "Live"
@@ -261,7 +261,7 @@
     "fileHash": "sha256-6b73fa46399deac0cb593ce6ee70b02a0884692cc057bb5a2c1a7b4415ab92a4"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Kuramanime.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Kuramanime.cs3",
     "status": 1,
     "version": 44,
     "name": "Kuramanime",
@@ -271,7 +271,7 @@
     ],
     "description": "Nonton streaming dan download anime subtitle Indonesia kualitas tinggi dari Kuramanime.",
     "fileSize": 44788,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AnimeMovie",
@@ -283,7 +283,7 @@
     "fileHash": "sha256-727b97268232e87605c77d4f463c54f911dcefc830cdba210bf7ea5808ab9060"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Kuronime.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Kuronime.cs3",
     "status": 1,
     "version": 25,
     "name": "Kuronime",
@@ -293,7 +293,7 @@
     ],
     "description": "Nonton streaming anime subtitle Indonesia dan download batch dari Kuronime.",
     "fileSize": 31161,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AnimeMovie",
@@ -305,7 +305,7 @@
     "fileHash": "sha256-690296d64fbb517c555d2d8d113183287adaf82b7a1de0131fb9e3ac367e38aa"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Layaranime.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Layaranime.cs3",
     "status": 1,
     "version": 1,
     "name": "Layaranime",
@@ -315,7 +315,7 @@
     ],
     "description": "Nonton streaming anime terlengkap dan terupdate dari Layaranime.",
     "fileSize": 19105,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "Anime",
@@ -327,7 +327,7 @@
     "fileHash": "sha256-e6d3f952b3ff72cf6423883ea1f2e88f1abd3e9ee9edbbbc6f3bf73d90ee1228"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/LayarKaca.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/LayarKaca.cs3",
     "status": 1,
     "version": 32,
     "name": "LayarKaca",
@@ -337,7 +337,7 @@
     ],
     "description": "Nonton streaming film bioskop sub Indo terlengkap dan terupdate dari LayarKaca21 (LK21).",
     "fileSize": 37628,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "Movie"
@@ -347,7 +347,7 @@
     "fileHash": "sha256-cf39a0ce0884111f9a29e84ab6bdbfbc478181bb9013c69e9f25556f3a56ae35"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Minioppai.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Minioppai.cs3",
     "status": 1,
     "version": 18,
     "name": "Minioppai",
@@ -357,7 +357,7 @@
     ],
     "description": "Nonton streaming video anime dewasa subtitle Indonesia dari Minioppai.",
     "fileSize": 35745,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "NSFW"
@@ -367,7 +367,7 @@
     "fileHash": "sha256-a374004e80229a95236597914ce4ba0a194866ebdc31f3df40b7eaf4533951c0"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Nekopoi.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Nekopoi.cs3",
     "status": 1,
     "version": 16,
     "name": "Nekopoi",
@@ -377,7 +377,7 @@
     ],
     "description": "Nonton streaming video dan animasi dewasa sub Indo terlengkap dari Nekopoi.",
     "fileSize": 52998,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "NSFW",
@@ -388,7 +388,7 @@
     "fileHash": "sha256-6a48613e149a1cd51ae6ed1a8630ff920b8d271b84a6d6b82cf20ddc3e40b4d8"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Ngefilm.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Ngefilm.cs3",
     "status": 1,
     "version": 4,
     "name": "Ngefilm",
@@ -398,7 +398,7 @@
     ],
     "description": "Nonton streaming film dan drama series subtitle Indonesia dari Ngefilm.",
     "fileSize": 31851,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AsianDrama",
@@ -410,7 +410,7 @@
     "fileHash": "sha256-537679f1f45087dfdbf47aab21f46203125448406129872504b4e11ddb702223"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Nimegami.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Nimegami.cs3",
     "status": 1,
     "version": 17,
     "name": "Nimegami",
@@ -420,7 +420,7 @@
     ],
     "description": "Nonton streaming anime subtitle Indonesia dan download batch dari Nimegami.",
     "fileSize": 35650,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AnimeMovie",
@@ -432,7 +432,7 @@
     "fileHash": "sha256-cfd59abea9a0fed58a3d05a872798d62a1fdaeac9b960292d9445cc381250ce8"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/NontonAnimeID.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/NontonAnimeID.cs3",
     "status": 1,
     "version": 30,
     "name": "NontonAnimeID",
@@ -442,7 +442,7 @@
     ],
     "description": "Nonton anime subtitle Indonesia terlengkap dan terupdate gratis dari NontonAnimeID.",
     "fileSize": 39564,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AnimeMovie",
@@ -454,17 +454,17 @@
     "fileHash": "sha256-753776fde360120d832e77a100b3090a5fdb1df41ae04ac0af7facbde20e0e7c"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/NontonDrama.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/NontonDrama.cs3",
     "status": 1,
-    "version": 5,
+    "version": 8,
     "name": "NontonDrama",
     "internalName": "NontonDrama",
     "authors": [
       "TeKuma25"
     ],
     "description": "Nonton streaming drama Asia, drama Korea, dan serial TV sub Indo dari NontonDrama (Dramamu).",
-    "fileSize": 29701,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "fileSize": 36479,
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AsianDrama",
@@ -472,10 +472,10 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=tv.nontondrama.vip&sz=%size%",
     "apiVersion": 1,
-    "fileHash": "sha256-f9c3e7046b442ac7263a6ad90abff5e25208960087846fe9ca987151d7514b0b"
+    "fileHash": "sha256-6b7639cc9fd911abba5408836177752828f7836a476ba8438a3e1144f19a2d75"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Oploverz.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Oploverz.cs3",
     "status": 1,
     "version": 59,
     "name": "Oploverz",
@@ -485,7 +485,7 @@
     ],
     "description": "Nonton anime subtitle Indonesia dari Oploverz dengan pilihan kualitas video.",
     "fileSize": 60448,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AnimeMovie",
@@ -497,7 +497,7 @@
     "fileHash": "sha256-dceb0a07330c39841112191cc6277bddee7ff495bcce61c2bca488e3c2eac675"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Oppadrama.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Oppadrama.cs3",
     "status": 1,
     "version": 3,
     "name": "Oppadrama",
@@ -507,7 +507,7 @@
     ],
     "description": "Nonton streaming drama Korea, drama Asia, dan film subtitle Indonesia terlengkap dari Oppadrama.",
     "fileSize": 25197,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AsianDrama",
@@ -518,7 +518,7 @@
     "fileHash": "sha256-b4ba05a8b0f47cdd21d8c0a7bfe92cea02f53b3d4f7bf41d427fcfe96af03a75"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Otakudesu.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Otakudesu.cs3",
     "status": 1,
     "version": 21,
     "name": "Otakudesu",
@@ -528,7 +528,7 @@
     ],
     "description": "Nonton streaming anime subtitle Indonesia terlengkap dan terupdate dari Otakudesu.",
     "fileSize": 32478,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AnimeMovie",
@@ -540,7 +540,7 @@
     "fileHash": "sha256-3b3bd6feb99500a3000937f526ea7bee108129213eb934a30e0266c7bdbb38b1"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Pencurimovie.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Pencurimovie.cs3",
     "status": 1,
     "version": 8,
     "name": "Pencurimovie",
@@ -550,7 +550,7 @@
     ],
     "description": "Nonton streaming film dan serial subtitle Indonesia & Melayu dari Pencurimovie.",
     "fileSize": 18067,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "Movie",
@@ -563,7 +563,7 @@
     "fileHash": "sha256-87fb44546d3019667fc89e70307d4933885f71d66b10826cac32d3959137e05f"
   },
   {
-    "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/Samehadaku.cs3",
+    "url": "https://raw.githubusercontent.com/rhieyoe21/IndoStream/builds/Samehadaku.cs3",
     "status": 1,
     "version": 29,
     "name": "Samehadaku",
@@ -573,7 +573,7 @@
     ],
     "description": "Nonton streaming dan download anime subtitle Indonesia terbaru dari Samehadaku.",
     "fileSize": 22248,
-    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "repositoryUrl": "https://github.com/rhieyoe21/IndoStream",
     "language": "id",
     "tvTypes": [
       "AnimeMovie",
